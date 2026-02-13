@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Free CRM Application">
+ 
+<listeners>
+     <listener class-name ="com.crm.qa.ExtentListner.ExtentReportListener"/>
+  </listeners>
+   
+  <test name="Free CRM Application Test Cases">
+    <classes>
+      <class name="com.crm.qa.testcases.SignUpTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
